@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Model output and metrics
+models/*.joblib
+metrics.json
+
+# DVC cache
+.dvc/cache/
+
+# IDE
+.vscode/
+.idea/
