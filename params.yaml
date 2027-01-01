@@ -1,0 +1,7 @@
+random_forest:
+  n_estimators: 300
+  max_depth: 5
+  min_samples_split: 2
+  random_state: 42
+
+test_size: 0.2
